@@ -60,5 +60,18 @@
       "delimobil.mp4.001.part"
     ],
     "sha256": "3d914658b061ef9fdf2435b6a32dd1cb87966c39b27f9d361e3729943e592f81"
+  },
+  {
+    "path": "assets/sozvezdie.mp4",
+    "parts": [
+      "sozvezdie.mp4.000.part",
+      "sozvezdie.mp4.001.part",
+      "sozvezdie.mp4.002.part",
+      "sozvezdie.mp4.003.part",
+      "sozvezdie.mp4.004.part",
+      "sozvezdie.mp4.005.part",
+      "sozvezdie.mp4.006.part"
+    ],
+    "sha256": "24b254c0d371841bea3f03d373c3f09bf27dd1462c01c929af9243deb256f558"
   }
 ]
